@@ -36,8 +36,8 @@ OS_Project/
 ## Installation
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/OS_Project.git
-cd OS_Project
+git clone https://github.com/AdhirajLama/SimulatedDeadlockAnalysisWorkbench.git
+cd SimulatedDeadlockAnalysisWorkbench
 pip install -r requirements.txt
 ```
 
